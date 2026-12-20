@@ -159,7 +159,7 @@ export default function LoveMatrixExperience() {
 
         <footer className="foot">
           <a className="brand" href="#top"><BrandMark /><span className="brand-copy"><strong>LOVE MATRIX</strong><small>A UNIVERSE FOR ONE</small></span></a>
-          <span className="foot-mid">DESIGNED WITH FEELING <i>♥</i> BUILT FOR ONE</span>
+          <span className="foot-mid">DESIGNED WITH FEELING <i>♥</i> BUILT FOR ONE · <a href="/privacy.html">GİZLİLİK</a> · <a href="/terms.html">KOŞULLAR</a></span>
           <span className="foot-right">© 2026 LENSTEDREAL <a href="#top" aria-label="Başa dön">↑</a></span>
         </footer>
       </div>
